@@ -55,6 +55,11 @@ npm run dev
 
 Then open `http://localhost:3000`.
 
+## Unit tests
+
+With Node.js 22.18+ and dependencies installed, run `npm test`. The opportunity
+description tests run locally without a database or API keys.
+
 ## Notes
 
 - **Database migrations**: this repo uses Drizzle; `npm run db:push` will sync schema to your DB during development.
